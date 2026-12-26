@@ -1,0 +1,237 @@
+/* About Page Specific Styles */
+
+.page-title {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 4px solid #FFD54F;
+    display: inline-block;
+}
+
+.about-content {
+    margin-top: 30px;
+}
+
+/* Brand Introduction Section */
+.about-section {
+    background: white;
+    border-radius: 8px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 26px;
+    color: #D32F2F;
+    margin-bottom: 20px;
+}
+
+.highlight-text {
+    font-size: 15px;
+    line-height: 2;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.slogan {
+    font-size: 22px;
+    color: #D32F2F;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(to right, #FFF59D, #FFD54F);
+    border-radius: 5px;
+}
+
+.about-image {
+    width: 300px;
+    text-align: center;
+}
+
+.brand-logo-large {
+    max-width: 100%;
+    height: auto;
+}
+
+/* History Section */
+.history-section {
+    background: white;
+    border-radius: 8px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.history-section h2 {
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.history-card {
+    background: linear-gradient(135deg, #FFF59D 0%, #FFD54F 100%);
+    border-radius: 8px;
+    padding: 25px;
+    display: flex;
+    gap: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.history-card:hover {
+    transform: translateY(-3px);
+}
+
+.year {
+    font-size: 36px;
+    font-weight: bold;
+    color: #D32F2F;
+    min-width: 100px;
+    text-align: center;
+}
+
+.history-content h4 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.history-content p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Features Section */
+.features-section {
+    background: white;
+    border-radius: 8px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.features-section h2 {
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    text-align: center;
+    padding: 25px;
+    background: #F9F9F9;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.feature-card:hover {
+    background: linear-gradient(135deg, #FFF59D 0%, #FFD54F 50%);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.feature-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.feature-card p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Company Info Section */
+.company-info {
+    background: white;
+    border-radius: 8px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.company-info h2 {
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.company-box {
+    background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #1976D2;
+}
+
+.company-box h3 {
+    font-size: 22px;
+    color: #1976D2;
+    margin-bottom: 20px;
+}
+
+.company-box p {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.company-box strong {
+    color: #1976D2;
+}
+
+.company-desc {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px solid #90CAF9;
+    line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-section {
+        flex-direction: column;
+    }
+    
+    .about-image {
+        width: 100%;
+    }
+    
+    .history-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}

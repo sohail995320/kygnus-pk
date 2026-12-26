@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - KyGnus Oil Pakistan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    <div class="top-bar">Pakistan Official Distributor</div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="images/logo copy.png" alt="KyGnus Logo" class="logo">
+                    <div class="brand-text">
+                        <h1>キグヌス石油株式会社 <span class="pps">PPS</span> 貞盈巴基斯坦總代理</h1>
+                    </div>
+                </div>
+                <div class="tagline">
+                    KyGnus Oil is the general agent of KG motor oil in Pakistan
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="about.html">品牌故事</a></li>
+                <li><a href="news.html">活動報導</a></li>
+                <li><a href="products.html">產品介紹</a></li>
+              
+                <li><a href="contact.html" class="active">聯絡我們</a></li>
+                <li><a href="index.html">首頁</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            
+            <h1 class="page-title">聯絡我們</h1>
+            
+            <div class="contact-wrapper">
+                
+                <!-- Contact Information -->
+                <section class="contact-info-section">
+                    <div class="info-box">
+                        <h2>KyGnus Oil 巴基斯坦總代理</h2>
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div class="info-content">
+                                <h3>地址 Address</h3>
+                                <p>Main Office: Haji Abad Shooba by pass road timergara lower dir</p>
+                             
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">📞</div>
+                            <div class="info-content">
+                                <h3>電話 Phone</h3>
+                                <p>+923038695411</p>
+                                <p>+923151544153</p>
+                               
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">📧</div>
+                            <div class="info-content">
+                                <h3>電子郵件 Email</h3>
+                                
+                                <p>wajidalik639@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">🕒</div>
+                            <div class="info-content">
+                                <h3>營業時間 Business Hours</h3>
+                                <p>Saturday - Thirsday: 9:00 AM - 6:00 PM</p>
+                                <p>Working Hours: 9:00 AM - 2:00 PM</p>
+                                <p>Friday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Contact Form -->
+                <section class="contact-form-section">
+                    <div class="form-box">
+                        <h2>留言給我們 Send Us a Message</h2>
+                        <p class="form-description">如有任何問題或需求，請填寫以下表單，我們會盡快回覆您。</p>
+                        
+                        <div class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">姓名 Name *</label>
+                                <input type="text" id="name" name="name" placeholder="請輸入您的姓名" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">電子郵件 Email *</label>
+                                <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">電話 Phone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+92-XXX-XXXXXXX">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">主旨 Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">請選擇...</option>
+                                    <option value="product">產品詢問 Product Inquiry</option>
+                                    <option value="order">訂購 Order</option>
+                                    <option value="dealer">經銷商申請 Dealer Application</option>
+                                    <option value="support">技術支援 Technical Support</option>
+                                    <option value="other">其他 Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">訊息內容 Message *</label>
+                                <textarea id="message" name="message" rows="6" placeholder="請輸入您的訊息內容..." required></textarea>
+                            </div>
+                            
+                            <button type="button" class="submit-btn" onclick="handleSubmit()">
+                                送出訊息 Send Message
+                            </button>
+                        </div>
+                        
+                        <div id="successMessage" class="success-message" style="display: none;">
+                            <div class="success-icon">✓</div>
+                            <h3>訊息已送出！</h3>
+                            <p>感謝您的聯繫，我們會盡快回覆您。</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <nav class="footer-nav">
+                <a href="about.html">品牌故事</a>
+                <span class="separator">•</span>
+                <a href="news.html">活動報導</a>
+                <span class="separator">•</span>
+                <a href="products.html">產品介紹</a>
+                <span class="separator">•</span>
+               
+                <span class="separator">•</span>
+                <a href="contact.html">聯絡我們</a>
+                <span class="separator">•</span>
+                <a href="index.html">首頁</a>
+            </nav>
+            <p class="copyright">
+                COPYRIGHT © KYGNUS SEKIYU K.K.貞盈總代理 ALLRIGHTS RESERVED.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
