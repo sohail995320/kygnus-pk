@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - KyGnus Oil Pakistan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+    <div class="top-bar">Pakistan Official Distributor</div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="images/logo copy.png" alt="KyGnus Logo" class="logo">
+                    <div class="brand-text">
+                        <h1>キグヌス石油株式会社 <span class="pps">PPS</span> 貞盈巴基斯坦總代理</h1>
+                    </div>
+                </div>
+                <div class="tagline">
+                    KyGnus Oil is the general agent of KG motor oil in Pakistan
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="about.html">品牌故事</a></li>
+                <li><a href="news.html">活動報導</a></li>
+                <li><a href="products.html" class="active">產品介紹</a></li>
+             
+                <li><a href="contact.html">聯絡我們</a></li>
+                <li><a href="index.html">首頁</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            
+            <h1 class="page-title">產品介紹</h1>
+            
+            <!-- Product Categories -->
+            <div class="product-categories">
+                <button class="category-btn active" onclick="filterProducts('all')">全部產品</button>
+                <button class="category-btn" onclick="filterProducts('premium')">Premium 系列</button>
+                <button class="category-btn" onclick="filterProducts('eco')">Eco 環保系列</button>
+                <button class="category-btn" onclick="filterProducts('additive')">添加劑</button>
+            </div>
+            
+            <div class="products-list">
+
+                //product filter
+                <div class="product-item" data-category="additive">
+                    <div class="product-image">
+                        <img src="images/products/Filter.jpeg" alt="ERZ + plus" onerror="this.src='images/logo.png'">
+                    </div>
+                    <div class="product-details">
+                        <h2 class="product-name">KYGNUS High-Performance Oil Filter</h2>
+<p class="product-description">
+    The KYGNUS Oil Filter is engineered to provide long-lasting engine protection. Built with high-quality filtration media and a precision structure, it effectively removes impurities and metal particles from engine oil, ensuring smooth performance and extending engine life. Reliable and durable, it delivers consistent protection for your vehicle every time you drive.
+</p>
+<ul class="product-features-list">
+    <li>Advanced filtration technology effectively removes contaminants from engine oil</li>
+    <li>High-quality filter media enhances engine protection and efficiency</li>
+    <li>Resistant to high temperature and pressure for stable performance</li>
+    <li>Precision design ensures excellent sealing and leak prevention</li>
+    <li>Helps extend engine life and reduce wear</li>
+    <li>Suitable for most gasoline and diesel engines</li>
+</ul>
+                        <p class="product-price">定價：PKR 1499</p>
+                    </div>
+                </div>
+                
+                <!-- Product 1: ERZ + plus -->
+                <div class="product-item" data-category="additive">
+                    <div class="product-image">
+                        <img src="images/products/erz-plus.jpg" alt="ERZ + plus" onerror="this.src='images/logo.png'">
+                    </div>
+                    <div class="product-details">
+                        <h2 class="product-name">ERZ + plus 全效汽油精</h2>
+                        <p class="product-description">
+                            Kygnus母企業:三愛石油 (日經指數8097) 共同研發100%真正日本原裝，業界「最高規格 86% 」黃金獨家配方。PAE +Surfactant+Glycol Solvent=86%
+                        </p>
+                        <ul class="product-features-list">
+                            <li>PAE為業界堪稱最強有效除積碳配方</li>
+                            <li>Surfactant進一步清除PAE無法清潔的積垢、脂膠殘留燃燒物</li>
+                            <li>Glycol Solvent活性界面劑提升燃油燃燒</li>
+                            <li>86%黃金獨家配方直達「EGR 」系統，抑制積碳保護</li>
+                            <li>可連續使用不傷機件</li>
+                            <li>適用於汽油、油電混合引擎</li>
+                        </ul>
+                        <p class="product-price">定價：PKR 2,999 / 200ml</p>
+                    </div>
+                </div>
+
+                <!-- Product 2: Premium Euro 5W30 (4L) -->
+                <div class="product-item" data-category="premium">
+                    <div class="product-image">
+                        <img src="images/products/premium-euro-5w30-4l.jpg" alt="Premium Euro 5W30" onerror="this.src='images/logo.png'">
+                    </div>
+                    <div class="product-details">
+                        <h2 class="product-name">Premium Euro 5W30 (4L)</h2>
+                        <p class="product-description">
+                            歐洲版全新頂級配方 - Kygnus針對歐洲車種，特別推出【柴汽共用】全新產品，特別為VAG、BMW、Benz 等歐洲車系引擎設計。強韌的潤滑油膜，可適用於嚴峻的駕駛狀況，專用於歐洲柴汽油引擎。
+                        </p>
+                        <p class="product-cert">
+                            <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                            <strong>認證適用：</strong>API:SP/CF，ACEA: C3，VW 504.507，MB-229.31，MB-229.51，MB-229.52，BMWLL04，PORSCHE C30，OPEL OV 0401547，CF-4
+                        </p>
+                        <p class="product-price">定價：PKR 14,900 / 4L</p>
+                    </div>
+                </div>
+
+                <!-- Product 3: Premium Euro 5W30 (1L) -->
+                <div class="product-item" data-category="premium">
+                    <div class="product-image">
+                        <img src="images/products/premium-euro-5w30-1l.jpg" alt="Premium Euro 5W30 1L" onerror="this.src='images/logo.png'">
+                    </div>
+                    <div class="product-details">
+                        <h2 class="product-name">Premium Euro 5W30 (1L)</h2>
+                        <p class="product-description">
+                            歐洲版全新頂級配方 - 獨特添加劑與頂級基礎油配方設計，有效提升操駕反應、節能省油、提高抗爆性能，提供更優越更耐高溫的保護。
+                        </p>
+                        <p class="product-cert">
+                            <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                            <strong>認證適用：</strong>API:SP/CF，ACEA: C3，VW 504.507，MB-229.31，MB-229.51，MB-229.52，BMWLL04
+                        </p>
+                        <p class="product-price">定價：PKR 3,750 / 1L</p>
+                    </div>
+                </div>
+
+                <!-- Product 4: 5W30 Ba:n Premium SP (4L) -->
+                <div class="product-item" data-category="premium">
+                    <div class="product-image">
+                        <img src="images/products/5w30-premium-sp-4l.jpg" alt="5W30 Premium SP" onerror="this.src='images/logo.png'">
+                    </div>
+                    <div class="product-details">
+                        <h2 class="product-name">5W30 Ba:n Premium SP (4L)</h2>
+                        <p class="product-description">
+                            APISP認證-夢幻逸品SP頂級全方位配方。通過美國石油協會最新最高API SP認證，全面抑制缸內直噴車種通病(LSPI)-低速預燃。全新獨家配方升級專門用於幫助防止TGDI渦輪增壓汽油直噴引擎之通病。此外通過ILSAC(最高省油認證)GF6等級。
+                        </p>
+                        <p class="product-cert">
+                            <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                            <strong>規格認證：</strong>API:SP/CF，ILSAC認證:GF-6A<br>
+                            <strong>適用：</strong>一般NA/渦輪，缸內直噴，相容新/舊式節能引擎
+                        </p>
+                        <p class="product-price">定價：PKR 12,900 / 4L</p>
+                    </div>
+                </div>
+
+                <!-- Product 5: 5W30 Ba:n Premium SP (1L) -->
+                <div class="product-item" data-category="premium">
+                    <div class="product-image">
+                        <img src="images/products/5w30-premium-sp-1l.jpg" alt="5W30 Premium SP 1L" onerror="this.src='images/logo.png'">
+                    </div>
+                    <div class="product-details">
+                        <h2 class="product-name">5W30 Ba:n Premium SP (1L)</h2>
+                        <p class="product-description">
+                            APISP認證-夢幻逸品SP頂級全方位配方。適用於一般NA/渦輪，缸內直噴，相容新/舊式節能引擎。省油、保護全新選擇。
+                        </p>
+                        <p class="product-cert">
+                            <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                            <strong>規格認證：</strong>API:SP/CF，ILSAC認證:GF-6A
+                        </p>
+                        <p class="product-price">定價：PKR 3,500 / 1L</p>
+                    </div>
+                </div>
+
+                <!-- Product 6: 5W40 Ba:n Premium (4L) -->
+                <div class="product-item" data-category="premium">
+                    <div class="product-image">
+                        <img src="images/products/5w40-premium-4l.jpg" alt="5W40 Premium" onerror="this.src='images/logo.png'">
+                    </div>
+                    <div class="product-details">
+                        <h2 class="product-name">5W40 Ba:n Premium (4L)</h2>
+                        <p class="product-description">
+                            全業界最高級別全合成機油 - 廣泛使用於各類進口品牌及國產品牌車輛，普遍適用於高里程數車輛、高性能引擎，加速及拉轉快速直接並提供更全面的五大作用效果(潤滑、散熱、清潔、防鏽、密封)使引擎性能完全發揮。潤滑性高、耐熱性佳、散溫效果快具有極優良的耐磨損性。
+                        </p>
+                        <p class="product-cert">
+                            <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                            <strong>規格認證：</strong>API:SP/CF，ACEA: A3/B4<br>
+                            <strong>適用認證：</strong>MB-225.5，MB-229.3，MB-229.5，VW 502/505，BMWLL-01，PORSCHE A40，Renault RN0700，Renault RN0710，CF-4
+                        </p>
+                        <p class="product-price">定價：PKR 12,900 / 4L</p>
+                    </div>
+                </div>
+
+                <!-- Product 7: 5W40 Ba:n Premium (1L) -->
+                <div class="product-item" data-category="premium">
+                    <div class="product-image">
+                        <img src="images/products/5w40-premium-1l.jpg" alt="5W40 Premium 1L" onerror="this.src='images/logo.png'">
+                    </div>
+                    <div class="product-details">
+                        <h2 class="product-name">5W40 Ba:n Premium (1L)</h2>
+                        <p class="product-description">
+                            全業界最高級別全合成機油 - 潤滑性高、耐熱性佳、散溫效果快具有極優良的耐磨損性。
+                        </p>
+                        <p class="product-cert">
+                            <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                            <strong>規格認證：</strong>API:SP/CF，ACEA: A3/B4<br>
+                            <strong>適用認證：</strong>MB-225.5，MB-229.3，MB-229.5，VW 502/505，BMWLL-01
+                        </p>
+                        <p class="product-price">定價：PKR 3,500 / 1L</p>
+                    </div>
+                </div>
+
+                <!-- Product 8: 5W50 Ba:n Premium (4L) -->
+                <div class="product-item" data-category="premium">
+                    <div class="product-image">
+                        <img src="images/products/5w50-premium-4l.jpg" alt="5W50 Premium" onerror="this.src='images/logo.png'">
+                    </div>
+                    <div class="product-details">
+                        <h2 class="product-name">5W50 Ba:n Premium (4L)</h2>
+                        <p class="product-description">
+                            改裝界最期盼之全合成獨家絕品 - 結合日本三大賽事F3/SF/D1賽車經驗及近百年時由技術之研發團隊，針對劇烈操駕、改裝車種、歐美大馬力車種特別開發之產品。高潤性、優良耐磨性、低噪音，日本專業團隊技術突破。
+                        </p>
+                        <p class="product-cert">
+                            <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                            <strong>規格認證：</strong>API :SP，ACEA:A3/B4<br>
+                            <strong>適用認證：</strong>MB-226.5，MB-229.3，MB-229.5，VW 502/505，BMWLL-01，CF-4
+                        </p>
+                        <p class="product-price">定價：PKR 14,900 / 4L</p>
+                    </div>
+                </div>
+
+                <!-- Product 9: 5W50 Ba:n Premium (1L) -->
+                <div class="product-item" data-category="premium">
+                    <div class="product-image">
+                        <img src="images/products/5w50-premium-1l.jpg" alt="5W50 Premium 1L" onerror="this.src='images/logo.png'">
+                    </div>
+                    <div class="product-details">
+                        <h2 class="product-name">5W50 Ba:n Premium (1L)</h2>
+                        <p class="product-description">
+                            改裝界最期盼之全合成獨家絕品 - 針對劇烈操駕、改裝車種、歐美大馬力車種特別開發之產品。高潤性、優良耐磨性、低噪音。
+                        </p>
+                        <p class="product-cert">
+                            <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                            <strong>規格認證：</strong>API :SP，ACEA:A3/B4<br>
+                            <strong>適用認證：</strongContinue10:09 AM
+MB-226.5，MB-229.3，MB-229.5，VW 502/505，BMWLL-01，CF-4
+</p>
+<p class="product-price">定價：PKR 3,750 / 1L</p>
+</div>
+</div>
+
+            <!-- Product 10: 0W20 Ba:n Formula Eco SP -->
+            <div class="product-item" data-category="eco">
+                <div class="product-image">
+                    <img src="images/products/0w20-eco-sp-4l.jpg" alt="0W20 Eco SP" onerror="this.src='images/logo.png'">
+                </div>
+                <div class="product-details">
+                    <h2 class="product-name">0W20 Ba:n Formula Eco SP (4L)</h2>
+                    <p class="product-description">
+                        油電能節SP配方 - Kygnus公司針對油電車(Hybrid)特別推出，符合油電混合車款低黏度要求，低黏度可保護油電車不會因引擎不斷啟動及熄火下而造成磨損。兼具低黏度及提升燃油效益，減少油電引擎運轉時的阻力。優良的引擎保護及清潔，防止積碳的生成。
+                    </p>
+                    <p class="product-cert">
+                        <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                        <strong>規格認證：</strong>API:SP ILSAC認證:GF-6A
+                    </p>
+                    <p class="product-price">定價：PKR 10,900 / 4L</p>
+                </div>
+            </div>
+
+            <!-- Product 11: 5W30 Ba:n Formula Eco SP -->
+            <div class="product-item" data-category="eco">
+                <div class="product-image">
+                    <img src="images/products/5w30-eco-sp-4l.jpg" alt="5W30 Eco SP" onerror="this.src='images/logo.png'">
+                </div>
+                <div class="product-details">
+                    <h2 class="product-name">5W30 Ba:n Formula Eco SP (4L)</h2>
+                    <p class="product-description">
+                        全能燃油節油SP配方 - 通過美國石油協會最新最高API SP認證，全面抑缸內直噴車種通病(LSPI)-低速預燃，通過ILSAC(最高省油認證) GF-6A等級。省油、保護全新選擇。全能燃油節油環保配方，節能省油，降低發動機的噪音，一般小資族首選。
+                    </p>
+                    <p class="product-cert">
+                        <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                        <strong>規格認證：</strong>API:SP/CF，ILSAC認證:GF-6A
+                    </p>
+                    <p class="product-price">定價：PKR 10,900 / 4L</p>
+                </div>
+            </div>
+
+            <!-- Product 12: 5W40 Ba:n Formula Eco SP -->
+            <div class="product-item" data-category="eco">
+                <div class="product-image">
+                    <img src="images/products/5w40-eco-sp-4l.jpg" alt="5W40 Eco SP" onerror="this.src='images/logo.png'">
+                </div>
+                <div class="product-details">
+                    <h2 class="product-name">5W40 Ba:n Formula Eco SP (4L)</h2>
+                    <p class="product-description">
+                        全能燃油節油SP配方 - 通過美國石油協會最新最高API SP認證，全面抑制缸內直噴車種通病(LSPI)-低速預燃，均衡的黏度，帶給車輛最完整的性能表現。Kygnus的獨家保護配方，對於一般高里程家庭自用車種提供全面性的潤滑保護，另外也可對應老車、經典車對於清潔的需求，避免造成過度清潔，延長機械壽命，減少摩耗。
+                    </p>
+                    <p class="product-cert">
+                        <strong>配方：</strong>日本原裝、巴基斯坦限定販售<br>
+                        <strong>規格認證：</strong>API:SP/CF<br>
+                        <strong>推薦使用：</strong>一般通勤車、高里程之汽油車或是經典老車以及中、重型汽油引擎之車型
+                    </p>
+                    <p class="product-price">定價：PKR 10,900 / 4L</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+<footer class="main-footer">
+    <div class="container">
+        <nav class="footer-nav">
+            <a href="about.html">品牌故事</a>
+            <span class="separator">•</span>
+            <a href="news.html">活動報導</a>
+            <span class="separator">•</span>
+            <a href="products.html">產品介紹</a>
+          
+            <span class="separator">•</span>
+            <a href="contact.html">聯絡我們</a>
+            <span class="separator">•</span>
+            <a href="index.html">首頁</a>
+        </nav>
+        <p class="copyright">
+            COPYRIGHT © KYGNUS SEKIYU K.K.貞盈總代理 ALLRIGHTS RESERVED.
+        </p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>
+````
