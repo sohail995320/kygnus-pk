@@ -333,4 +333,29 @@ a:focus-visible,button:focus-visible{outline:3px solid #003087}
 .sticky-contact{color:#ffd200;border-color:rgba(255,210,0,.85)}
 .sticky-contact:hover,.sticky-contact.is-active{background:#ffd200;color:#001a4d}
 .faq-item summary::after{background:#fff3a6;color:#001a4d}
-@media(max-width:600px){@media(prefers-reduced-motion:reduce){
+/* Button perfection pass 28 Dec 2026 — every control tested */
+.logo-link{text-decoration:none;min-height:56px;border-radius:14px}
+.logo-link:focus-visible{outline:3px solid #ffd200;outline-offset:4px}
+.btn{white-space:nowrap;text-decoration:none}
+.btn:active,.sticky-btn:active,.category-btn:active,.product-ask:active,.whatsapp-btn:active,.whatsapp-float:active{transform:translateY(0) scale(.98)}
+summary:focus-visible{outline:3px solid #003087;outline-offset:3px;border-radius:8px}
+.faq-item summary{display:flex;align-items:center;min-height:52px}
+.footer-whatsapp a{display:inline-flex;align-items:center;min-height:44px;padding:6px 10px}
+.footer-nav a{padding:6px 10px}
+.news-list a{padding:6px 2px}
+.card-link{padding:6px 2px}
+.category-btn{font-family:inherit}
+.whatsapp-btn{white-space:nowrap}
+@media(max-width:600px){
+ /* 12 dots must all fit a 360px phone: flexible tap zones, visual dot stays small */
+ .slider-dots{left:10px;right:10px;transform:none;gap:0;bottom:4px}
+ .slider-dots .dot{flex:1 1 0;width:auto;min-width:0;height:44px}
+ .slider-dots .dot.active{width:auto;flex:1.8 1 0}
+ .slider-arrow{display:flex;width:44px;height:44px;font-size:24px;background:rgba(0,18,51,.55)}
+ .slider-prev{left:8px}.slider-next{right:8px}
+ .hero-actions .btn{flex:1 1 140px;padding:13px 16px}
+ .whatsapp-btn{white-space:normal;text-align:center;width:100%}
+ .category-btn{flex:1 1 42%;padding:12px 10px}
+ .nav-menu li a{min-height:48px}
+}
+@media(prefers-reduced-motion:reduce){.btn,.sticky-btn,.category-btn,.product-ask{transition:none}}
