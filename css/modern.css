@@ -333,17 +333,4 @@ a:focus-visible,button:focus-visible{outline:3px solid #003087}
 .sticky-contact{color:#ffd200;border-color:rgba(255,210,0,.85)}
 .sticky-contact:hover,.sticky-contact.is-active{background:#ffd200;color:#001a4d}
 .faq-item summary::after{background:#fff3a6;color:#001a4d}
-.kygnus-japan-strip{margin:26px 0 4px;background:linear-gradient(90deg,#ffd200,#ffe95c 45%,#ffd200);border:2px solid #003087;border-radius:20px;padding:24px 30px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;box-shadow:var(--shadow);position:relative;overflow:hidden}
-.kygnus-japan-strip::before{content:"KYGNUS KYGNUS KYGNUS KYGNUS";position:absolute;top:6px;left:18px;font-size:11px;font-weight:900;letter-spacing:3px;color:rgba(0,48,135,.18);white-space:nowrap}
-.kygnus-swan{width:110px;height:auto;flex:none;animation:logoFloat 5s ease-in-out infinite}
-.kygnus-japan-logo{font-size:clamp(34px,5.5vw,54px);font-weight:900;font-style:italic;color:#003087;line-height:.95;letter-spacing:.5px}
-.kygnus-japan-logo span{display:block;font-size:clamp(15px,2.4vw,21px);font-style:normal;letter-spacing:6px;color:#001a4d;margin-top:6px}
-.kygnus-japan-copy{flex:1;min-width:220px;color:#001a4d}
-.kygnus-japan-copy strong{display:block;font-size:20px;letter-spacing:2px;text-transform:uppercase;color:#001a4d}
-.kygnus-japan-copy span{color:#24365e;font-size:15.5px;font-weight:600}
-.kygnus-japan-btn{flex:none;background:#003087;color:#ffd200;box-shadow:0 12px 28px rgba(0,48,135,.35)}
-.kygnus-japan-btn:hover{background:#001a4d;color:#ffd200}
-.kygnus-note{text-align:center;font-size:16.5px;color:#001a4d;margin:18px 0 0;letter-spacing:.4px;font-weight:600}
-.kygnus-note strong{font-style:italic;color:#003087;letter-spacing:1px}
-@media(max-width:600px){.kygnus-japan-strip{padding:24px 20px;text-align:center;justify-content:center}.kygnus-japan-copy{text-align:center}.kygnus-japan-btn{width:100%}.kygnus-swan{width:88px}}
-@media(prefers-reduced-motion:reduce){.kygnus-swan{animation:none}}
+@media(max-width:600px){@media(prefers-reduced-motion:reduce){
