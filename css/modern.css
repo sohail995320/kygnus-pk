@@ -181,3 +181,18 @@ img{max-width:100%}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
  .reveal{opacity:1;transform:none}
 }
+
+/* Senior audit fixes 28 Dec 2026 */
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--gold);color:#111;font-weight:800;padding:12px 18px;z-index:100;border-radius:0 0 12px 0}
+.skip-link:focus{left:0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.slider-dots .dot{width:28px;height:28px;min-width:28px;background:transparent;position:relative}
+.slider-dots .dot::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:12px;height:12px;border-radius:999px;background:rgba(255,255,255,.55);transition:all .3s}
+.slider-dots .dot.active{width:44px;background:transparent}
+.slider-dots .dot.active::after{width:34px;background:var(--gold)}
+.company-info{margin:34px 0}
+.company-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:0 10px 30px rgba(12,14,18,.07);line-height:1.85;color:var(--muted)}
+.company-box h3{color:var(--ink);margin-bottom:10px}
+.features-grid{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.features-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.features-grid{grid-template-columns:1fr}.brand-text h1{font-size:20px}.top-bar{letter-spacing:1.5px}}
