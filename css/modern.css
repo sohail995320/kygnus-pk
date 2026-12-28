@@ -276,32 +276,74 @@ body{padding-bottom:104px}
  .brand-name{font-size:20px}
 }
 
-/* Rvenis packaging-inspired royal blue + gold theme 28 Dec 2026 */
-:root{--ink:#04122e;--ink2:#0a1f4d;--gold:#d9a441;--gold2:#f0c46a;--line:#e3d9c2;--shadow:0 18px 45px rgba(4,18,46,.18)}
-body{background:linear-gradient(180deg,#f4ead2 0,#fffaf0 420px,#f4ead2 100%)}
-.main-header{background:linear-gradient(90deg,#020b21,#0a2a6b 45%,#04122e 70%,#0a2a6b);border-bottom:2px solid var(--gold)}
-.main-nav{background:linear-gradient(90deg,#04122e,#08245c,#04122e)}
-.nav-menu li a.active{background:linear-gradient(135deg,var(--gold2),#b9821e);color:#141414}
-.slider-wrapper{background:#04122e}
-.slider-wrapper::after{background:linear-gradient(90deg,rgba(2,11,33,.82),rgba(4,18,46,.35) 55%,transparent)}
-.card-header{background:linear-gradient(135deg,#04122e,#0a2a6b)}
-.news-box{background:linear-gradient(135deg,#04122e,#0a2456)}
-.trust-item{background:linear-gradient(135deg,#04122e,#0a2a6b);border-color:rgba(217,164,65,.55)}
-.product-price{background:linear-gradient(135deg,#0a2a6b,#04122e)}
-.main-footer{background:linear-gradient(180deg,#0a2456,#020b21)}
-.sticky-actions{background:rgba(4,18,46,.96);border-color:rgba(217,164,65,.55)}
-.sticky-products{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,#b9821e)}
-.category-btn{border-color:#0a2a6b}
-.category-btn.active{background:linear-gradient(135deg,var(--gold2),#b9821e)}
-.rvenis-strip{margin:26px 0 4px;background:linear-gradient(90deg,#020b21,#0a2a6b 40%,#04122e 65%,#0a2a6b);border:1px solid rgba(217,164,65,.6);border-radius:20px;padding:26px 30px;display:flex;align-items:center;gap:26px;flex-wrap:wrap;box-shadow:var(--shadow);position:relative;overflow:hidden}
-.rvenis-strip::before{content:"RVENIS RVENIS RVENIS RVENIS";position:absolute;top:6px;left:18px;font-size:11px;font-weight:900;letter-spacing:3px;color:rgba(255,255,255,.14);white-space:nowrap}
-.rvenis-logo{font-size:clamp(38px,6vw,58px);font-weight:900;font-style:italic;color:#2f6fe4;line-height:1;text-shadow:0 2px 0 rgba(255,255,255,.25)}
-.rvenis-logo span{color:var(--gold2);font-style:normal}
-.rvenis-copy{flex:1;min-width:220px;color:#fff}
-.rvenis-copy strong{display:block;font-size:20px;letter-spacing:2.5px;text-transform:uppercase;color:#fff}
-.rvenis-copy strong::before{content:"";display:inline-block;width:34px;height:12px;margin-right:10px;background:linear-gradient(180deg,#111 33%,#c8102e 33% 66%,#f5b301 66%);border:1px solid rgba(255,255,255,.5);vertical-align:middle}
-.rvenis-copy span{color:#dbe6ff;font-size:15.5px}
-.rvenis-btn{flex:none}
-.rvenis-note{text-align:center;font-size:16.5px;color:#0a2a6b;margin:18px 0 0;letter-spacing:.4px}
-.rvenis-note strong{font-style:italic;color:#2f6fe4}
-@media(max-width:600px){.rvenis-strip{padding:24px 20px;text-align:center;justify-content:center}.rvenis-copy{text-align:center}.rvenis-btn{width:100%}}
+
+/* Real Kygnus theme: yellow + navy + swan, KYGNUS FROM JAPAN (28 Dec 2026) */
+:root{--ink:#001a4d;--ink2:#003087;--gold:#ffd200;--gold2:#ffe14d;--line:#e6e2cf;--text:#10203f;--muted:#4c5a73;--shadow:0 18px 45px rgba(0,26,77,.16)}
+body{background:linear-gradient(180deg,#fff8d6 0,#ffffff 420px,#fffdf2 100%);color:var(--text)}
+::selection{background:#ffd200;color:#001a4d}
+.top-bar{background:#ffd200;color:#001a4d}
+.main-header{background:linear-gradient(90deg,#001233,#003087 50%,#001a4d);border-bottom:4px solid #ffd200}
+.logo{filter:drop-shadow(0 4px 14px rgba(255,210,0,.45))}
+.brand-text h1,.brand-name{background:linear-gradient(90deg,#fff,#fff3a6 55%,#ffd200);-webkit-background-clip:text;background-clip:text}
+.main-nav{background:#001a4d;border-bottom:1px solid rgba(255,210,0,.5)}
+.nav-menu li a{color:#eaf0ff}
+.nav-menu li a:hover{background:rgba(255,210,0,.18);color:#fff}
+.nav-menu li a::after{background:#ffd200}
+.nav-menu li a.active{background:#ffd200;color:#001a4d}
+.slider-wrapper{background:#001a4d}
+.slider-wrapper::after{background:linear-gradient(90deg,rgba(0,18,51,.84),rgba(0,48,135,.32) 55%,transparent)}
+.hero-overlay .hero-line{background:linear-gradient(90deg,#ffd200,transparent)}
+.btn-gold{background:linear-gradient(135deg,#ffe14d,#ffd200 55%,#f5b301);color:#001a4d;box-shadow:0 12px 28px rgba(255,210,0,.45)}
+.btn-gold:hover{color:#001a4d;box-shadow:0 18px 36px rgba(255,210,0,.55)}
+.slider-dots .dot.active::after{background:#ffd200}
+.slider-arrow:hover{background:#ffd200;color:#001a4d}
+.page-title{color:#001a4d}
+.page-title::after{background:linear-gradient(90deg,transparent,#ffd200,transparent)}
+.card-header{background:linear-gradient(135deg,#001a4d,#003087)}
+.play-icon{color:#ffd200}
+.card-link,.read-more,.faq-section a,.info-content a{color:#003087}
+.card-link:hover,.read-more:hover{color:#001a4d}
+.news-box{background:linear-gradient(135deg,#001a4d,#003087);color:#eef3ff}
+.news-list a{color:#ffd200}
+.news-list .date{color:#c9d6f2}
+.trust-item{background:linear-gradient(135deg,#001a4d,#003087);border-color:rgba(255,210,0,.65)}
+.trust-item strong{color:#ffd200}
+.trust-item span{color:#eaf0ff}
+.slogan{color:#003087}
+.history-card .year{color:#003087;-webkit-text-stroke:1px #ffd200}
+.category-btn{border-color:#003087;color:#001a4d}
+.category-btn:hover{border-color:#ffd200}
+.category-btn.active{background:#ffd200;color:#001a4d;box-shadow:0 12px 26px rgba(255,210,0,.45)}
+.product-image{background:radial-gradient(circle at 50% 35%,#fffbe0,#fff0a6)}
+.product-price{background:linear-gradient(135deg,#003087,#001a4d);color:#ffd200}
+.news-date-badge{background:#fff3a6;color:#001a4d}
+.page-btn:hover,.page-btn.active{background:#ffd200;border-color:#ffd200;color:#001a4d}
+.info-icon{background:#fff3a6}
+.form-group input,.form-group textarea,.form-group select{background:#fffef5}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:#003087;box-shadow:0 0 0 4px rgba(255,210,0,.35)}
+.submit-btn{background:linear-gradient(135deg,#ffe14d,#ffd200 55%,#f5b301);color:#001a4d;box-shadow:0 12px 26px rgba(255,210,0,.4)}
+.main-footer{background:linear-gradient(180deg,#003087,#001233);color:#dbe6ff;border-top:4px solid #ffd200}
+.footer-nav a:hover{color:#ffd200}
+.back-top{background:#ffd200;color:#001a4d}
+.skip-link{background:#ffd200;color:#001a4d}
+a:focus-visible,button:focus-visible{outline:3px solid #003087}
+.sticky-actions{background:rgba(0,26,77,.97);border-color:rgba(255,210,0,.65)}
+.sticky-products{background:linear-gradient(135deg,#ffe14d,#ffd200 55%,#f5b301);color:#001a4d}
+.sticky-products:hover{color:#001a4d}
+.sticky-contact{color:#ffd200;border-color:rgba(255,210,0,.85)}
+.sticky-contact:hover,.sticky-contact.is-active{background:#ffd200;color:#001a4d}
+.faq-item summary::after{background:#fff3a6;color:#001a4d}
+.kygnus-japan-strip{margin:26px 0 4px;background:linear-gradient(90deg,#ffd200,#ffe95c 45%,#ffd200);border:2px solid #003087;border-radius:20px;padding:24px 30px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.kygnus-japan-strip::before{content:"KYGNUS KYGNUS KYGNUS KYGNUS";position:absolute;top:6px;left:18px;font-size:11px;font-weight:900;letter-spacing:3px;color:rgba(0,48,135,.18);white-space:nowrap}
+.kygnus-swan{width:110px;height:auto;flex:none;animation:logoFloat 5s ease-in-out infinite}
+.kygnus-japan-logo{font-size:clamp(34px,5.5vw,54px);font-weight:900;font-style:italic;color:#003087;line-height:.95;letter-spacing:.5px}
+.kygnus-japan-logo span{display:block;font-size:clamp(15px,2.4vw,21px);font-style:normal;letter-spacing:6px;color:#001a4d;margin-top:6px}
+.kygnus-japan-copy{flex:1;min-width:220px;color:#001a4d}
+.kygnus-japan-copy strong{display:block;font-size:20px;letter-spacing:2px;text-transform:uppercase;color:#001a4d}
+.kygnus-japan-copy span{color:#24365e;font-size:15.5px;font-weight:600}
+.kygnus-japan-btn{flex:none;background:#003087;color:#ffd200;box-shadow:0 12px 28px rgba(0,48,135,.35)}
+.kygnus-japan-btn:hover{background:#001a4d;color:#ffd200}
+.kygnus-note{text-align:center;font-size:16.5px;color:#001a4d;margin:18px 0 0;letter-spacing:.4px;font-weight:600}
+.kygnus-note strong{font-style:italic;color:#003087;letter-spacing:1px}
+@media(max-width:600px){.kygnus-japan-strip{padding:24px 20px;text-align:center;justify-content:center}.kygnus-japan-copy{text-align:center}.kygnus-japan-btn{width:100%}.kygnus-swan{width:88px}}
+@media(prefers-reduced-motion:reduce){.kygnus-swan{animation:none}}
