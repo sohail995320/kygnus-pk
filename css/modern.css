@@ -392,3 +392,33 @@ body{padding-bottom:92px}
 .slider-wrapper{background:radial-gradient(circle at 82% 22%,rgba(255,210,0,.34),transparent 34%),linear-gradient(120deg,#001233,#003087 62%,#001a4d)}
 .hero-subtitle{font-size:clamp(16px,2.2vw,21px);line-height:1.55;color:#eaf0ff;margin:-6px 0 22px;max-width:520px}
 @media(max-width:600px){.slider-wrapper{height:340px;min-height:340px}.hero-wordmark{right:-72px;font-size:64px}}
+
+/* Compact phone header/nav/cards + slim sticky bar (Sohail screenshot 28 Dec 18:23) */
+@media(max-width:700px){
+ .container{padding:0 14px}
+ .main-header{position:sticky;top:0;z-index:70;padding:7px 0;border-bottom-width:3px}
+ .header-content{display:flex;align-items:center}
+ .logo-section{display:flex;align-items:center;flex-wrap:nowrap;gap:10px;min-width:0}
+ .wordmark-badge{width:38px;height:38px;border-radius:10px;font-size:23px}
+ .brand-text{min-width:0}
+ .brand-text h1{font-size:18px;line-height:1.1;white-space:nowrap}
+ .main-nav{position:sticky;top:55px;z-index:69}
+ .main-nav .container{padding:0 8px}
+ .nav-menu{display:flex;flex-direction:row;flex-wrap:nowrap;justify-content:flex-start;gap:6px;overflow-x:auto;padding:6px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .nav-menu::-webkit-scrollbar{display:none}
+ .nav-menu li{flex:0 0 auto;border:none}
+ .nav-menu li a{display:inline-flex;align-items:center;min-height:38px;padding:8px 15px;font-size:14.5px;white-space:nowrap;border-radius:999px}
+ .nav-menu li a::after{display:none}
+ .trust-strip{grid-template-columns:1fr;gap:8px;margin:14px 0 2px}
+ .trust-item{padding:12px 14px;border-radius:14px}
+ .trust-item strong{font-size:15.5px;margin-bottom:2px}
+ .trust-item span{font-size:13.5px;line-height:1.4}
+ .sticky-actions{left:12px;right:12px;bottom:calc(8px + env(safe-area-inset-bottom));padding:4px;gap:5px}
+ .sticky-btn{min-height:42px;padding:8px 10px;font-size:14.5px}
+ .sticky-btn svg{width:17px;height:17px}
+ body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+ html{scroll-padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+ .whatsapp-float{display:none!important}
+ .back-top{bottom:calc(62px + env(safe-area-inset-bottom));width:42px;height:42px}
+ .hero-slider{margin-top:14px}
+}
