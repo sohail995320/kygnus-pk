@@ -277,7 +277,7 @@ body{padding-bottom:104px}
 }
 
 
-/* Real Kygnus theme: yellow + navy + swan, KYGNUS FROM JAPAN (28 Dec 2026) */
+/* Real Kygnus theme: yellow + navy, KYGNUS FROM JAPAN (28 Dec 2026) */
 :root{--ink:#001a4d;--ink2:#003087;--gold:#ffd200;--gold2:#ffe14d;--line:#e6e2cf;--text:#10203f;--muted:#4c5a73;--shadow:0 18px 45px rgba(0,26,77,.16)}
 body{background:linear-gradient(180deg,#fff8d6 0,#ffffff 420px,#fffdf2 100%);color:var(--text)}
 ::selection{background:#ffd200;color:#001a4d}
@@ -359,3 +359,36 @@ summary:focus-visible{outline:3px solid #003087;outline-offset:3px;border-radius
  .nav-menu li a{min-height:48px}
 }
 @media(prefers-reduced-motion:reduce){.btn,.sticky-btn,.category-btn,.product-ask{transition:none}}
+
+
+/* Text wordmark + compact mobile actions 28 Dec 2026 */
+.wordmark-badge{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:52px;height:52px;border-radius:14px;background:#ffd200;color:#001a4d;font-size:32px;font-weight:900;line-height:1;box-shadow:0 8px 22px rgba(255,210,0,.35)}
+.text-wordmark{display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#001a4d,#003087);color:#ffd200;font-weight:900;letter-spacing:2px;border:2px solid #ffd200}
+.card-wordmark{width:104px;height:104px;border-radius:16px;font-size:19px;padding:10px;overflow-wrap:anywhere}
+.brand-wordmark-large{min-height:220px;border-radius:20px;font-size:clamp(38px,6vw,64px);flex-direction:column;gap:12px;padding:30px 18px}
+.brand-wordmark-large span{color:#fff;font-size:17px;letter-spacing:.4px;font-weight:800}
+html{scroll-padding-bottom:96px}
+body{padding-bottom:92px}
+.main-footer{padding-bottom:34px}
+.sticky-actions{bottom:14px;padding:6px;gap:6px;background:rgba(0,26,77,.94)}
+.sticky-btn{min-height:48px;min-width:150px;padding:11px 24px;font-size:15.5px}
+.whatsapp-float{bottom:82px;min-height:52px;padding:10px 18px 10px 14px}
+.back-top{bottom:82px;width:48px;height:48px}
+@media(max-width:700px){
+ html{scroll-padding-bottom:calc(82px + env(safe-area-inset-bottom))}
+ body{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
+ .main-footer{padding-bottom:28px}
+ .wordmark-badge{width:44px;height:44px;border-radius:12px;font-size:27px}
+ .sticky-actions{left:10px;right:10px;bottom:calc(8px + env(safe-area-inset-bottom));width:auto;gap:6px;padding:5px;border:1px solid rgba(255,210,0,.65);border-radius:999px;background:rgba(0,26,77,.93);box-shadow:0 12px 32px rgba(0,0,0,.32)}
+ .sticky-btn{flex:1 1 0;min-width:0;min-height:46px;padding:10px 8px;font-size:15px;gap:6px}
+ .sticky-btn svg{width:18px;height:18px}
+ /* WhatsApp stays in footer/contact/product buttons; no second floating layer covering phone content */
+ .whatsapp-float{display:none}
+ .back-top{left:12px;bottom:calc(70px + env(safe-area-inset-bottom));width:44px;height:44px;font-size:21px}
+ .card-wordmark{width:132px;height:92px}
+}
+
+.hero-wordmark{position:absolute;right:-18px;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:center;color:rgba(255,210,0,.16);font-size:clamp(54px,9vw,118px);font-weight:900;letter-spacing:8px;white-space:nowrap;pointer-events:none}
+.slider-wrapper{background:radial-gradient(circle at 82% 22%,rgba(255,210,0,.34),transparent 34%),linear-gradient(120deg,#001233,#003087 62%,#001a4d)}
+.hero-subtitle{font-size:clamp(16px,2.2vw,21px);line-height:1.55;color:#eaf0ff;margin:-6px 0 22px;max-width:520px}
+@media(max-width:600px){.slider-wrapper{height:340px;min-height:340px}.hero-wordmark{right:-72px;font-size:64px}}
