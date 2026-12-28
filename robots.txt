@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sohail995320.github.io/kygnus-pk/sitemap.xml
