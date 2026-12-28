@@ -213,3 +213,25 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .whatsapp-btn:hover{background:#1eb856;color:#fff}
 @media(max-width:600px){.whatsapp-float{right:14px;bottom:14px;padding:12px 16px 12px 14px}.whatsapp-float span{display:none}}
 @media(prefers-reduced-motion:reduce){.whatsapp-float{animation:none}}
+
+/* Always-visible Products + Contact sticky bar 28 Dec 2026 */
+body{padding-bottom:104px}
+.sticky-actions{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:95;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(12,14,18,.94);border:1px solid rgba(245,179,1,.45);box-shadow:0 18px 45px rgba(0,0,0,.38);backdrop-filter:blur(10px);animation:stickyUp .6s .25s both}
+@keyframes stickyUp{from{opacity:0;transform:translate(-50%,26px)}to{opacity:1;transform:translate(-50%,0)}}
+.sticky-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;min-width:168px;padding:13px 30px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s,color .25s}
+.sticky-btn svg{flex:0 0 auto}
+.sticky-products{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,#d98e00);color:#161616;box-shadow:0 10px 26px rgba(245,179,1,.38)}
+.sticky-products:hover{color:#161616;transform:translateY(-2px);box-shadow:0 16px 34px rgba(245,179,1,.5)}
+.sticky-contact{background:transparent;color:#ffe9a8;border:2px solid rgba(245,179,1,.75)}
+.sticky-contact:hover{color:#111;background:var(--gold2);transform:translateY(-2px)}
+.sticky-btn.is-active{outline:3px solid rgba(255,255,255,.85);outline-offset:2px}
+.sticky-contact.is-active{background:var(--gold2);color:#111}
+.whatsapp-float{bottom:96px}
+@media(max-width:700px){
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+  .sticky-actions{left:0;right:0;bottom:0;transform:none;width:100%;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-radius:20px 20px 0 0;border-left:none;border-right:none;border-bottom:none;animation:stickyUpMobile .6s .25s both}
+  @keyframes stickyUpMobile{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+  .sticky-btn{flex:1;min-width:0;min-height:56px;padding:14px 10px;font-size:17px}
+  .whatsapp-float{bottom:calc(92px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){.sticky-actions{animation:none}.sticky-btn{transition:none}}
